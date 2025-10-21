@@ -3,7 +3,7 @@
 with pkgs;
 
 (buildFHSUserEnv {
-  name = "elasticsearch-grouping-mixup-rescorer";
+  name = "opensearch-pagination-extension";
   targetPkgs = pkgs: [
     (bashInteractive.override { forFHSEnv = true; })
   ];

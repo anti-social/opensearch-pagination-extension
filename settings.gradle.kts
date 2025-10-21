@@ -1,1 +1,1 @@
-rootProject.name = "pagination-extension"
+rootProject.name = "opensearch-pagination-extension"
